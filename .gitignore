@@ -1,0 +1,12 @@
+# Compiled binaries and object files
+*.o
+*.out
+mini_ids
+build/
+
+# VS Code workspace settings
+.vscode/
+
+# Packet capture files (keep test captures local)
+*.pcap
+*.pcapng
