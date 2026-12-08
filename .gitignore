@@ -10,3 +10,5 @@ build/
 # Packet capture files (keep test captures local)
 *.pcap
 *.pcapng
+cmake-build-*/
+.idea/

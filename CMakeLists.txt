@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.20)
+project(mini_ids LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_compile_options(-Wall -Wextra -Wpedantic)
+
+add_executable(mini_ids
+        src/main.cpp
+)
+target_include_directories(mini_ids PRIVATE include)
