@@ -8,5 +8,9 @@ add_compile_options(-Wall -Wextra -Wpedantic)
 
 add_executable(mini_ids
         src/main.cpp
+        src/packet_ingester.cpp
+        src/protocolParser.cpp
+        include/protocolParser.h
 )
+
 target_include_directories(mini_ids PRIVATE include)
