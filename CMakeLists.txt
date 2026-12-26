@@ -11,6 +11,8 @@ add_executable(mini_ids
         src/packet_ingester.cpp
         src/protocolParser.cpp
         include/protocolParser.h
+        include/ahoCorasick.h
+        src/ahoCorasick.cpp
 )
 
 target_include_directories(mini_ids PRIVATE include)
