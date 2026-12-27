@@ -13,6 +13,10 @@ add_executable(mini_ids
         include/protocolParser.h
         include/ahoCorasick.h
         src/ahoCorasick.cpp
+        include/tracker.h
+        src/tracker.cpp
+        include/detector.h
+        src/detector.cpp
 )
 
 target_include_directories(mini_ids PRIVATE include)
