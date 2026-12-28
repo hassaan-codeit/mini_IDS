@@ -17,6 +17,8 @@ add_executable(mini_ids
         src/tracker.cpp
         include/detector.h
         src/detector.cpp
+        include/alertManager.h
+        src/alertManager.cpp
 )
 
 target_include_directories(mini_ids PRIVATE include)

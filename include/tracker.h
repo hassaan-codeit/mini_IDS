@@ -96,6 +96,9 @@
      //heap method
      std::size_t expireIdle(std::uint64_t now, std::uint64_t idleTimeout);
 
+     std::size_t getCount() const { return count; }
+     std::size_t getBucketCount() const { return buckets.size(); }
+     std::size_t getHeapSize() const { return expiryQueue.size(); }
 
      //AVOIDS ACCIDENTAL COPYING
      tracker(const tracker&) = delete;

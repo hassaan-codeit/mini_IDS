@@ -3,6 +3,12 @@
 *.out
 mini_ids
 build/
+dist/
+*.spec
+*.exe
+*.obj
+__pycache__/
+*.pyc
 
 # VS Code workspace settings
 .vscode/

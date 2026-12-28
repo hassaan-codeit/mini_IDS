@@ -1,0 +1,37 @@
+p# mini_IDS signature rules (one literal pattern per line)
+# Note: comment lines MUST start with '#' in column 1.
+
+# --- Quick smoke-test rule (matches your sample capture) ---
+# Put a '#' in front of this line when testing a clean/benign HTTP baseline.
+GET /index.html
+
+# --- Admin / Sensitive Path Probes ---
+GET /admin
+GET /wp-admin
+GET /.env
+GET /phpmyadmin
+../etc/passwd
+..\..\windows\system32
+
+# --- SQL Injection Patterns ---
+UNION SELECT
+OR 1=1
+DROP TABLE
+SELECT * FROM
+information_schema
+
+# --- Web / XSS & Command Injection ---
+<script>
+javascript:
+/bin/sh
+cmd.exe
+powershell.exe
+wget http://
+curl http://
+
+# --- Suspicious Scanners & Plaintext Auth ---
+User-Agent: sqlmap
+User-Agent: Nikto
+User-Agent: Nmap
+Authorization: Basic
+password=
